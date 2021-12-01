@@ -1,9 +1,11 @@
-# These are the scrum master policies for team food.
-1. Scrum Master adds issues to scrumboard, and assigns to each member.
-2. Each member goes to the scrumboard to see their issue/assignment to know what they are working on.
-3. Need at least 1 commit that contributes to the group/project (Judged by the scrum master based on the assignment, or what it will add to the project as a whole.).
-4. When the issue is completed, move it to ready for review in scrumboard, and send the tangible link to the scrum master or put the link into the readme.
-* 
-This project works to spread awareness on pet adoption and animals that would be suitable for an individual. Here they can learn about different animals and pets and information if they want it.
+# Scrum Board Overview
+For our team, the scrum master decided to use Kanban for the scrum board, in order to use a format that he and the other members of the team are already familiar with. This way we could keep up with the issues, see each task that goes into an issue, and see the member that is assigned. Each member can see what they must do in a clear way and makes it easier for the group as a whole.
+
+# Scrum Master Policies
+1. Scrum Master reads through the assignment for the week, and creates a milestone for the week and adds the issues.
+1. Scrum Master reads through the assignment for the week, and creates a milestone for the week and adds the issues.
+2. The scrum master creates tasks for these issues and assigns each member to their respective issue.
+3. The scrum master creates a timebox in the readme for the week, putting a column for the issue or any parts of the issue, as well as the tangible link column.
+4.
 
 
