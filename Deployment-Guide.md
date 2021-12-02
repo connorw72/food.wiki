@@ -19,7 +19,7 @@ buy it for free.
 
 
 
-2. **Set up Virtual environment** and **install pip packages**; one of the key things is the requirements.txt file in repository
+2.  **Install pip packages**; one of the key things is the requirements.txt file in repository
    - Run command to make sure python3 is installed on Linux in terminal:
 $ python3 --version
      - Must make sure Python 3.9.5 exists
@@ -27,7 +27,8 @@ $ python3 --version
    - Run command to make sure pip is installed: 
 $ pip3 --version
 
-   - Pip3 was not installed, and I used command : "$ sudo apt install python-pip" but it did not work. 
+   - Pip3 was not installed, and I used command : "$ sudo apt install python-pip" but it did not work.
+   - As of 12/1/21, the pip3 installed using the code. Had to replace python with python3, the latest version 
 
    - Next, add team food user: sudo adduser teamfood
    - Update: sudo apt-get update and sudo apt-get upgrade 
@@ -50,6 +51,10 @@ git config --global user.email "tanayrayavarapu@domain.com"
 ls -al
 cd teamfood
 
+4. **Setup Virtual Environment for Python**
+   - Create a seperate directory to store files using command:  mkdir flask-gunicorn
+   - Install flask and gunicorn packages 
+       - Use command: ~/flask-gunicorn$ pip3 install flask gunicorn
    
 
 4. **Establish a service file**, a file used to run web applications
