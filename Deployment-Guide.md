@@ -15,6 +15,7 @@ buy it for free.
    -  Configure SSH in order to run the website on Ubuntu Server: 
    - Connect to server via SSH using the key: ssh -i "teamfood.pem" ubuntu@ec2-18-117-37-233.us-east-2.compute.amazonaws.com
       - When launching the EC2 instance for the Ubuntu Server, I had to download a .pem file and called it teamfood.pem in order to provide a secure connection between user and website when deploying
+      - Click connect under the running instance and launch the Linux Server 
 
 
 
@@ -23,8 +24,10 @@ buy it for free.
 $ python3 --version
      - Must make sure Python 3.9.5 exists
 
-   - Run command to make sure pip is installed: $ pip3 --version
+   - Run command to make sure pip is installed: 
+$ pip3 --version
 
+   - Pip3 was not installed, and I used command : "$ sudo apt install python-pip" but it did not work. 
 
 3. **Establish a service file**, a file used to run web applications
 
