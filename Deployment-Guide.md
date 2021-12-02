@@ -2,7 +2,7 @@
 
 ## AWS Setup 
 __[Link to Deployment Timetable with Screenshots](https://docs.google.com/document/d/1CnUgrEOaBEkarbom8t4-QB-iBG9zsTitnZ6huIYOVTU/edit?usp=sharing)__
-![](file:///Users/Austin/Desktop/Screen%20Shot%202021-12-02%20at%202.03.00%20PM.png)
+![f](file:///Users/Austin/Desktop/Screen%20Shot%202021-12-02%20at%202.03.00%20PM.png)
 
 1. **AWS (Amazon Web Services)** or **Raspberry Pi**
 Raspberry Pi costs a lot, so we are settling for AWS and its EC2 instance to deploy the website. You can use the credit card information to 
