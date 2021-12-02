@@ -15,17 +15,21 @@ buy it for free.
    - Connect to server via SSH using the key: ssh -i "teamfood.pem" ubuntu@ec2-18-117-37-233.us-east-2.compute.amazonaws.com
       - When launching the EC2 instance for the Ubuntu Server, I had to download a .pem file and called it teamfood.pem in order to provide a secure connection between user and website when deploying
       - Click connect under the running instance and launch the Linux Server 
-      <img width="882" alt="Screen Shot 2021-12-02 at 2 03 02 PM" src="https://user-images.githubusercontent.com/60719508/144511102-3f77abcb-9ee5-4e92-9154-9f9d6545de8e.png">
-      <img width="634" alt="Screen Shot 2021-12-02 at 2 19 33 PM" src="https://user-images.githubusercontent.com/60719508/144512484-9cf120f2-28cd-4154-aa74-63197ece4d86.png">
+        <img width="882" alt="Screen Shot 2021-12-02 at 2 03 02 PM" src="https://user-images.githubusercontent.com/60719508/144511102-3f77abcb-9ee5-4e92-9154-9f9d6545de8e.png">
+        <img width="634" alt="Screen Shot 2021-12-02 at 2 19 33 PM" src="https://user-images.githubusercontent.com/60719508/144512484-9cf120f2-28cd-4154-aa74-63197ece4d86.png">
 
 
       - Allocate an Elastic IPV4 Address by associating the ip address to it 
       <img width="622" alt="Screen Shot 2021-12-02 at 2 22 44 PM" src="https://user-images.githubusercontent.com/60719508/144512779-4a35104a-1717-4afa-b76c-7bd12eef1b5d.png">
+      <img width="590" alt="Screen Shot 2021-12-02 at 2 25 28 PM" src="https://user-images.githubusercontent.com/60719508/144513143-3fff310b-5afb-423e-8965-9c0a3a6fcbde.png">
 
 
 
+     - Launch Linux server through Ubuntu 
+     <img width="626" alt="Screen Shot 2021-12-02 at 2 27 56 PM" src="https://user-images.githubusercontent.com/60719508/144513780-e61fb2c1-9d8b-416b-b35a-17bb7135b412.png">
 
-2.  **Install pip packages**; one of the key things is the requirements.txt file in repository
+
+2. **Install pip packages**; one of the key things is the requirements.txt file in repository
    - Run command to make sure python3 is installed on Linux in terminal:
 $ python3 --version
      - Must make sure Python Version 3 exists on the console
@@ -39,18 +43,30 @@ $ pip3 --version
    - Pip3 was not installed, and I used command : "$ sudo apt install python-pip" but it did not work.
    - As of 12/1/21, the pip3 installed using the code. Had to replace python with python3, the latest version 
 
+   <img width="1091" alt="Screen Shot 2021-12-02 at 2 34 58 PM" src="https://user-images.githubusercontent.com/60719508/144514124-d7c53426-29f8-410b-b8e7-7c9575685ee7.png">
+
    - Next, add team food user: sudo adduser teamfood
    - Update: sudo apt-get update and sudo apt-get upgrade 
    - Install python3 and nginx combined with command: sudo apt-get install python3-pip nginx git
       - Sudo apt install to install packages involving python and for configuring nginx
+
+      
       
 
 3. **Setup Github Repository Environment** to deploy website on host
    - Check Git version using command: git --version
       - Output: git version 2.24.3
+
+   
+      <img width="601" alt="Screen Shot 2021-12-02 at 2 43 15 PM" src="https://user-images.githubusercontent.com/60719508/144515510-0edc1c7e-ef92-4f98-bd88-92f7d3dd5372.png">
+
    - Configure the Github name and email address so that everytime we do a commit, it updates the website through the domain
       - Command: git config --global user.name "Tanay Rayavarapu"
 git config --global user.email "tanayrayavarapu@domain.com"
+
+    
+    <img width="597" alt="Screen Shot 2021-12-02 at 2 54 36 PM" src="https://user-images.githubusercontent.com/60719508/144516067-1c2ffd08-6a2e-42b2-b0f7-28f6c9ef9210.png">
+
 
    - Clone Github Repo: 
 &nbsp;
