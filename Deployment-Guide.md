@@ -29,10 +29,33 @@ $ pip3 --version
 
    - Pip3 was not installed, and I used command : "$ sudo apt install python-pip" but it did not work. 
 
-3. **Establish a service file**, a file used to run web applications
+   - Next, add team food user: sudo adduser teamfood
+   - Update: sudo apt-get update and sudo apt-get upgrade 
+   - Install python3 and nginx combined with command: sudo apt-get install python3-pip nginx git
+      - Sudo apt install to install packages involving python and for configuring nginx
+      
 
-4. **Nginx setup** builds a reverse proxy; can allow you to run multiple web servers on deployment services like raspberry pi
+3. **Setup Github Repository Environment** to deploy website on host
+   - Check Git version using command: git --version
+      - Output: git version 2.24.3
+   - Configure the Github name and email address so that everytime we do a commit, it updates the website through the domain
+      - Command: git config --global user.name "Tanay Rayavarapu"
+git config --global user.email "tanayrayavarapu@domain.com"
 
-5. HTTP is unsecure, HTTPS is secure; unsecure site can be 
+   - Clone Github Repo: 
+&nbsp;
+ cd ~ git clone https://github.com/connorw72/food.git
+
+   - Then, open up repo in files:  
+ls -al
+cd teamfood
+
+   
+
+4. **Establish a service file**, a file used to run web applications
+
+5. **Nginx setup** builds a reverse proxy; can allow you to run multiple web servers on deployment services like raspberry pi
+
+6. HTTP is unsecure, HTTPS is secure; unsecure site can be 
 Go back to teams: **pull from github**; **check or update the dependencies**; **restart service file** 
 
