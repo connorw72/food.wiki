@@ -15,13 +15,23 @@ buy it for free.
    - Connect to server via SSH using the key: ssh -i "teamfood.pem" ubuntu@ec2-18-117-37-233.us-east-2.compute.amazonaws.com
       - When launching the EC2 instance for the Ubuntu Server, I had to download a .pem file and called it teamfood.pem in order to provide a secure connection between user and website when deploying
       - Click connect under the running instance and launch the Linux Server 
+      <img width="882" alt="Screen Shot 2021-12-02 at 2 03 02 PM" src="https://user-images.githubusercontent.com/60719508/144511102-3f77abcb-9ee5-4e92-9154-9f9d6545de8e.png">
+      <img width="634" alt="Screen Shot 2021-12-02 at 2 19 33 PM" src="https://user-images.githubusercontent.com/60719508/144512484-9cf120f2-28cd-4154-aa74-63197ece4d86.png">
+
+
+      - Allocate an Elastic IPV4 Address by associating the ip address to it 
+      <img width="622" alt="Screen Shot 2021-12-02 at 2 22 44 PM" src="https://user-images.githubusercontent.com/60719508/144512779-4a35104a-1717-4afa-b76c-7bd12eef1b5d.png">
+
 
 
 
 2.  **Install pip packages**; one of the key things is the requirements.txt file in repository
    - Run command to make sure python3 is installed on Linux in terminal:
 $ python3 --version
-     - Must make sure Python 3.9.5 exists
+     - Must make sure Python Version 3 exists on the console
+
+     ![Screen Shot 2021-12-02 at 2 03 00 PM](https://user-images.githubusercontent.com/89223703/144510767-529ec603-fe31-4ab0-a536-7fc41d910ebd.png)
+
 
    - Run command to make sure pip is installed: 
 $ pip3 --version
@@ -54,6 +64,8 @@ cd teamfood
    - Create a seperate directory to store files using command:  mkdir flask-gunicorn
    - Install flask and gunicorn packages 
        - Use command: ~/flask-gunicorn$ pip3 install flask gunicorn
+   
+![Screen Shot 2021-12-02 at 2 08 46 PM](https://user-images.githubusercontent.com/89223703/144511096-79395488-f9bf-4c70-be67-ba80e1f9d15c.png)
    
 
 4. **Establish a service file**, a file used to run web applications
