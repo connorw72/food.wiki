@@ -1,4 +1,4 @@
-# Steps to our website development process
+# Website Development Process
 
 ## AWS Setup 
 __[Link to Deployment Timetable with Screenshots](https://docs.google.com/document/d/1CnUgrEOaBEkarbom8t4-QB-iBG9zsTitnZ6huIYOVTU/edit?usp=sharing)__
