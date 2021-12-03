@@ -29,7 +29,7 @@ buy it for free.
      <img width="626" alt="Screen Shot 2021-12-02 at 2 27 56 PM" src="https://user-images.githubusercontent.com/60719508/144513780-e61fb2c1-9d8b-416b-b35a-17bb7135b412.png">
 
 
-2. ### Install pip packages; one of the key things is the requirements.txt file in repository
+2. ### Install Pip packages
    - Run command to make sure python3 is installed on Linux in terminal:
 $ python3 --version
      - Must make sure Python Version 3 exists on the console
@@ -53,7 +53,7 @@ $ pip3 --version
       
       
 
-3. ### Setup Github Repository Environment to deploy website on host
+3. ### Setup Github Repository Environment 
    - Check Git version using command: git --version
       - Output: git version 2.24.3
 
@@ -84,7 +84,7 @@ cd teamfood
 ![Screen Shot 2021-12-02 at 2 08 46 PM](https://user-images.githubusercontent.com/89223703/144511096-79395488-f9bf-4c70-be67-ba80e1f9d15c.png)
    
 
-5. ### Establish a service file, a file used to run web applications
+5. ### Establish a Service File
 
 6. ### Nginx setup builds a reverse proxy; can allow you to run multiple web servers on deployment services like raspberry pi
 
