@@ -1,7 +1,7 @@
 # Deployment Policy
 Everyone have the assignment pushed so that the website is ready to deploy by 11:00PM on Thursday of every week
 
-#Deployment Manager Backup List
+# Deployment Manager Backup List
 1. Tanay
 2. Pranav
 3. Chase
