@@ -86,8 +86,10 @@ cd teamfood
 
 5. ### Establish a Service File
 
-6. ### Nginx setup builds a reverse proxy; can allow you to run multiple web servers on deployment services like raspberry pi
+6. ### Configure Nginx builds a reverse proxy
+    - can allow you to run multiple web servers on deployment services like raspberry pi
 
-7. ### HTTP is unsecure, HTTPS is secure; unsecure site can be 
-Go back to teams: **pull from github**; **check or update the dependencies**; **restart service file** 
+7. ### HTTP is unsecure
+    - HTTPS is secure; unsecure site can be 
+    - Go back to teams: **pull from github**; **check or update the dependencies**; **restart service file** 
 
