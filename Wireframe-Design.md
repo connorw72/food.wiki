@@ -1,1 +1,1 @@
-![Screen Shot 2021-11-29 at 2 57 43 PM](https://user-images.githubusercontent.com/89223703/143955920-b221c674-82e5-4840-9981-46165d32b82f.png)
+![Animal Adoption Wireframe](https://user-images.githubusercontent.com/89223703/145302079-f7f57720-5e20-4077-8e01-50e62d9e3276.png)
