@@ -1,4 +1,4 @@
-# These are our create task plans. Going member by member, these are our steps and ideas on what to do for the CollegeBoard create task plans. These are all still in progress.
+### These are our create task plans. Going member by member, these are our steps and ideas on what to do for the CollegeBoard create task plans. These are all still in progress.
 
 # Tanay
 1. Steps to Create Task Website:
