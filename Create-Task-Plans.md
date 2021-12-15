@@ -29,4 +29,6 @@ These are our create task plans. Going member by member, these are our steps and
 	Something Else?
 (Need More Brainstorming)
 # Chase
-1. 
+1. An API that has a list of animals that can be adopted
+2. Simple hangman game 
+3. Sliding puzzle game with animal pictures
