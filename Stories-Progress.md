@@ -3,6 +3,12 @@
 2. Completed timebox of week 2 - Inputted all links
 3. Completed timebox of week 3 - Waiting for all links
 
+#Scrumboard
+1. Created all issues and milestone for week 1 - completed and moved to complete.
+2. Created all issues and milestone for week 2 - just placed into deployed column.
+3. Created all issues and milestone for week 3 - Ready for review, updated all tickets.
+
+
 # About Pages
 1. Implemented APIs.
 2. Created a toggle/mask button.
@@ -11,4 +17,4 @@
 # Blueprints
 1. Created blueprint python files for each member.
 2. Imported blueprints into main.py, and added the routes from personal blueprints.
-3. Works for Colin, but there is an issue that it says the blueprints cannot be found in the main.py.
+3. Works for Colin, but there is an issue that it says the blueprints cannot be found in the main.py (working on this).
