@@ -95,9 +95,13 @@ cd teamfood
    
 
 5. ### Establish a Service File
+    - Change user to ubuntu, and create homesite.service file in Gunicorn: 
+     sudo nano /etc/systemd/system/homesite.service
 
 6. ### Configure Nginx builds a reverse proxy
     - can allow you to run multiple web servers on deployment services like raspberry pi
+
+Check deployed website: [Team Food](http://tanayteamfood.tk/)
 
 7. ### HTTP is unsecure
     - HTTPS is secure; unsecure site can be 
