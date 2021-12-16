@@ -106,4 +106,6 @@ Check deployed website: [Team Food](http://tanayteamfood.tk/)
 7. ### HTTP is unsecure
     - HTTPS is secure; unsecure site can be 
     - Go back to teams: **pull from github**; **check or update the dependencies**; **restart service file** 
-
+    - Activate HTTPS and certbot and the website should be good to go!
+    
+     ![Screen Shot 2021-12-15 at 5 32 24 PM](https://user-images.githubusercontent.com/60719508/146291565-cd7805a5-2db0-4930-86f2-f1a5444b8eef.png)
