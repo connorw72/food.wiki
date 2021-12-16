@@ -3,7 +3,7 @@
 2. Completed timebox of week 2 - Inputted all links
 3. Completed timebox of week 3 - Waiting for all links
 
-#Scrumboard
+# Scrumboard
 1. Created all issues and milestone for week 1 - completed and moved to complete.
 2. Created all issues and milestone for week 2 - just placed into deployed column.
 3. Created all issues and milestone for week 3 - Ready for review, updated all tickets.
@@ -18,3 +18,12 @@
 1. Created blueprint python files for each member.
 2. Imported blueprints into main.py, and added the routes from personal blueprints.
 3. Works for Colin, but there is an issue that it says the blueprints cannot be found in the main.py (working on this).
+
+# Deployment
+1. There have been lots of issues with deployment - a hard process!
+2. Got the website deployed, with the link working.
+
+# Technical Officer Week 3 Crud search
+1. Began work on the CRUD search and dark mode features.
+2. Completed with two python files and 2 html files in the CRUD folder.
+3. Video?
