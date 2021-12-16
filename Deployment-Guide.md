@@ -120,3 +120,7 @@ Check deployed website: [Team Food](http://tanayteamfood.tk/)
      - pip install -r requirements.txt
      - sudo systemctl restart homesite.service
      - Website should be updated with the most recent commit from the repository for Team Food
+# Process to perform an update
+1. ![image (1)](https://user-images.githubusercontent.com/89223703/146321852-b6c0736c-a85c-4cf0-9b24-b20f4a4266a6.png)
+2. ![image](https://user-images.githubusercontent.com/89223703/146321860-82acf748-dcbc-4649-a701-2c14a6a27c02.png)
+3. ![image (2)](https://user-images.githubusercontent.com/89223703/146321870-55a64858-376a-4cb7-98b6-24284d0f981f.png)
