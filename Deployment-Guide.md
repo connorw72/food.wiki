@@ -111,3 +111,12 @@ Check deployed website: [Team Food](http://tanayteamfood.tk/)
     - Activate HTTPS and certbot and the website should be good to go!
     
      ![Screen Shot 2021-12-15 at 5 32 24 PM](https://user-images.githubusercontent.com/60719508/146291565-cd7805a5-2db0-4930-86f2-f1a5444b8eef.png)
+
+8. ### Update Website 
+     - Pull from Github Repository and Update website every Week
+     - cd into folder/directory: cd ~/food 
+     - Then, git pull
+     - Next, type in command source homesite/bin/activate
+     - pip install -r requirements.txt
+     - sudo systemctl restart homesite.service
+     - Website should be updated with the most recent commit from the repository for Team Food
