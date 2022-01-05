@@ -8,7 +8,6 @@
 2. Created all issues and milestone for week 2 - just placed into deployed column.
 3. Created all issues and milestone for week 3 - Ready for review, updated all tickets.
 
-
 # About Pages
 1. Implemented APIs.
 2. Created a toggle/mask button.
@@ -27,3 +26,9 @@
 1. Began work on the CRUD search and dark mode features.
 2. Completed with two python files and 2 html files in the CRUD folder.
 3. Video?
+4. Completed Video.
+
+# Pet Overview Page
+1. Worked on python file
+2. Ran into problems with PIL - working to fix
+
