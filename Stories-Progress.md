@@ -17,6 +17,7 @@
 1. Created blueprint python files for each member.
 2. Imported blueprints into main.py, and added the routes from personal blueprints.
 3. Works for Colin, but there is an issue that it says the blueprints cannot be found in the main.py (working on this).
+4. Fixed blueprints issues- told group to add bname.htmlfile to navbar to make it work - use bname.route within blueprint file.
 
 # Deployment
 1. There have been lots of issues with deployment - a hard process!
@@ -31,4 +32,8 @@
 # Pet Overview Page
 1. Worked on python file
 2. Ran into problems with PIL - working to fix
+3. Fixed PIL NoModuleError problem
+4. Tested to ensure that page worked
+5. Added all pets, descriptions, and images
+6. Added CSS to add to the theme of the website.
 
