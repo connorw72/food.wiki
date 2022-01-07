@@ -10,5 +10,7 @@ For the pull request explain what your code does and highlight important parts o
 2. Commit changes to local branch
 3. Pull from origin main
 4. Push commit to origin main
-
-Tell me if you are confused as well.
+5. Go to Github and look for pull request, or create a new one.
+6. Ensure that the head repository is connorw72/food
+7. Accept and merge the pull request if it allows, or fix the conflict if there is one.
+8. Pull the origin/main into your branch
