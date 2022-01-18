@@ -43,5 +43,17 @@ The control is used to create new data and databases within your code. It is mai
 # OOP, Class, Attribute, Method, Object
 
 # CRUD
+Crud is made up of four parts; Create, Read, Update and Delete. Most of these definitions are self-explanatory.
 
+**Create**
+Create is responsible for adding entirely new data to the database.
+
+**Read**
+Read is responsible for retrieving and displaying currently held data.
+
+**Update**
+Update is responsible for editing and changing data that has already been put into the database
+
+**Delete**
+Delete is responsible for completely removing data from a database.
 # Sort, Search-Linear/Binary
