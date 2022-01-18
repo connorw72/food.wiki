@@ -28,6 +28,7 @@ A way to organize a group of related views and other code. The views and code is
 The model is the code responsible for updating the view with new info collected from the database.
 ![model](https://user-images.githubusercontent.com/89219634/150032909-1ca649be-8697-406a-899e-e549dd308e80.PNG)
 
+**View**
 
 View is the main frontend of the code that the user will see. It is mainly the html pages that display all the collected data
 ![view](https://user-images.githubusercontent.com/89219634/150032609-57cd3ab3-3371-45b4-85b0-9b5486921e7a.PNG)
@@ -36,7 +37,6 @@ View is the main frontend of the code that the user will see. It is mainly the h
 
 The control is used to create new data and databases within your code. It is mainly responsible for the CRUD features of the program.
 ![control](https://user-images.githubusercontent.com/89219634/150032911-d2d5210c-ffd4-4b50-9a39-7e643f65ce66.PNG)
-**View**
 
 # Code Sequence, Procedures/Functions, Procedural Abstraction
 
