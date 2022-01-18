@@ -5,8 +5,7 @@
 # Lossless/Lossy Compression
 
 # Metadata
-Data that provides one or more aspects of another part of data. It summarizes basic information about other data that makes it easier to work with.
-<img width="592" alt="Screen Shot 2022-01-18 at 3 03 55 PM" src="https://user-images.githubusercontent.com/89223703/150032800-1a898c9f-f1d1-4f60-9ac9-93d3956b60a7.png">
+Data that provides one or more aspects of another part of data. It summarizes basic information about other data that makes it easier to work with.<img width="592" alt="Screen Shot 2022-01-18 at 3 03 55 PM" src="https://user-images.githubusercontent.com/89223703/150032800-1a898c9f-f1d1-4f60-9ac9-93d3956b60a7.png">
 
 # Computer Network, Parallel/Distributed computing
 
