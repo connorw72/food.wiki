@@ -51,16 +51,17 @@ Crud is made up of four parts; Create, Read, Update and Delete. Most of these de
 **Create**
 
 Create is responsible for adding entirely new data to the database.
-
+![control](https://user-images.githubusercontent.com/89219634/150032911-d2d5210c-ffd4-4b50-9a39-7e643f65ce66.PNG)
 **Read**
 
 Read is responsible for retrieving and displaying currently held data.
-
+![read](https://user-images.githubusercontent.com/89219634/150034223-f8802021-a8c3-4540-a4f8-0ffcefef2cc3.PNG)
 **Update**
 
 Update is responsible for editing and changing data that has already been put into the database
-
+![update](https://user-images.githubusercontent.com/89219634/150034225-82ed95a5-654e-40eb-9179-4a920d126f2c.PNG)
 **Delete**
 
 Delete is responsible for completely removing data from a database.
+![delete](https://user-images.githubusercontent.com/89219634/150034226-71c17c2f-98a6-4bb2-b473-3881718e3877.PNG)
 # Sort, Search-Linear/Binary
