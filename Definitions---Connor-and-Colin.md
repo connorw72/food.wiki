@@ -29,7 +29,7 @@ The model is the code responsible for updating the view with new info collected 
 **View**
 
 View is the main frontend of the code that the user will see. It is mainly the html pages that display all the collected data
-
+![view](https://user-images.githubusercontent.com/89219634/150032609-57cd3ab3-3371-45b4-85b0-9b5486921e7a.PNG)
 
 **Control**
 
