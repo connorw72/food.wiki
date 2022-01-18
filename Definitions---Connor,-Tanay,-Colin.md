@@ -15,6 +15,10 @@
 # Web API, REST, FETCH, Async, Request, Response
 
 # Blueprints
+A way to organize a group of related views and other code. The views and code is registered in a blueprint rather than an application. Routes are then created by the blueprint in order to access the different applications.
+<img width="428" alt="Screen Shot 2022-01-18 at 2 54 25 PM" src="https://user-images.githubusercontent.com/89223703/150031884-82697ee8-7bfc-49b7-83c0-1175ca61d897.png">
+<img width="751" alt="Screen Shot 2022-01-18 at 2 54 34 PM" src="https://user-images.githubusercontent.com/89223703/150031897-25ad236e-3cca-44d5-8fa0-81a3312fcda6.png">
+<img width="351" alt="Screen Shot 2022-01-18 at 2 54 38 PM" src="https://user-images.githubusercontent.com/89223703/150031905-85fb6494-2299-457c-9416-03e5bac51fe7.png">
 
 # MVC
 
