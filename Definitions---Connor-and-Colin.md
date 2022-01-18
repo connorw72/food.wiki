@@ -15,6 +15,12 @@ Data that provides one or more aspects of another part of data. It summarizes ba
 # Protocol, TCP/IP, HTTP, GET, POST
 
 # Library, Dependencies, Import
+A dependency is an essential functionality that is needed for a part of the code to work. Different libraries can be a dependency for a specific line of code to work and depend on. Libraries are specific prewritten code that users can utilize. Import is where one module gains access to the code, by the process of importing the code.
+<img width="309" alt="Screen Shot 2022-01-18 at 3 29 19 PM" src="https://user-images.githubusercontent.com/89223703/150035258-e5d8e98b-9e30-402e-9364-6c0fb821ada6.png">
+<img width="173" alt="Screen Shot 2022-01-18 at 3 28 58 PM" src="https://user-images.githubusercontent.com/89223703/150035296-45a79639-45d9-4048-8023-dd75dca55233.png">
+
+<img width="301" alt="Screen Shot 2022-01-18 at 3 29 09 PM" src="https://user-images.githubusercontent.com/89223703/150035300-dd8b4947-9129-4a5d-8853-15fa8749fa36.png">
+
 
 # Web API, REST, FETCH, Async, Request, Response
 There is originally a request for information, that is then fetched. Once fetched it returns the response from the data that it was taken from, and displayed. With a REST, the same actions and responses are always gotten, while a Web API pulls the info only based on what the request wants. Async reloads and pulls data without any actual manual input. 
