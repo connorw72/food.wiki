@@ -21,6 +21,15 @@ A way to organize a group of related views and other code. The views and code is
 <img width="351" alt="Screen Shot 2022-01-18 at 2 54 38 PM" src="https://user-images.githubusercontent.com/89223703/150031905-85fb6494-2299-457c-9416-03e5bac51fe7.png">
 
 # MVC
+**Model**
+The model is the code responsible for updating the view with new info collected from the database.
+
+**View**
+View is the main frontend of the code that the user will see. It is mainly the html pages that display all the collected data
+
+
+**Control**
+The control is used to create new data and databases within your code. It is mainly responsible for the CRUD features of the program.
 
 # Code Sequence, Procedures/Functions, Procedural Abstraction
 
