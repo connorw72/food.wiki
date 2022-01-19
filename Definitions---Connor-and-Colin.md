@@ -5,6 +5,10 @@ A bit is a binary digit that are expressed as 0's and 1's, and is the most basic
 
 # Data, Data Abstraction
 Data is information that has been made efficient for processing. Data abstraction reduces a body of data in order to simplify the representation of all the data. Data abstraction allows the user to interact with the data easier, because it gives it to them in a simpler form. 
+<img width="682" alt="Screen Shot 2022-01-19 at 2 57 25 PM" src="https://user-images.githubusercontent.com/89223703/150231873-903071ce-288e-41a6-a7bd-4ede601c6ca2.png">
+<img width="358" alt="Screen Shot 2022-01-19 at 2 57 45 PM" src="https://user-images.githubusercontent.com/89223703/150231878-f3bb86fc-a017-4338-b8bd-c5c95f20bca6.png">
+The data is being made into different lists, such as file and animal to make it easier to represent.
+
 
 # Lossless/Lossy Compression
 A method of data compression that reduces the size of a file by eliminating data in the file. Lossy reduces bits, although data is lost in the way. A common use of lossy compression is the JPEG algorithm. Lossless also reduces bits, stored or transmitted.
