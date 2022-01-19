@@ -61,6 +61,17 @@ The control is used to create new data and databases within your code. It is mai
 
 # Code Sequence, Procedures/Functions, Procedural Abstraction
 
+**Code Sequence**
+
+A code sequence is a set of functions or actions that are completed in a specified order until all parts have been carried out.
+
+**Procedures/Functions**
+
+Procedures and functions can be used to call upon a block of code. A procedure performs a task while a function returns values.
+
+**Procedural Abstraction**
+
+Procedural abstraction is the use of a method or procedure whose purpose we know, however we do not know how the code itself works.
 # OOP, Class, Attribute, Method, Object
 
 **OOP**
