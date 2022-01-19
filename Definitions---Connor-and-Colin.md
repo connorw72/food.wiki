@@ -4,6 +4,7 @@ A bit is a binary digit that are expressed as 0's and 1's. A group of 8 bits are
 <img width="432" alt="Screen Shot 2022-01-18 at 3 17 13 PM" src="https://user-images.githubusercontent.com/89223703/150034112-ae615352-a949-4ee9-9f8e-f336f3c22039.png">
 
 # Data, Data Abstraction
+Data abstraction reduces a body of data in order to simplify the representation of all the data. 
 
 # Lossless/Lossy Compression
 
