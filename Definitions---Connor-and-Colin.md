@@ -26,7 +26,7 @@ A dependency is an essential functionality that is needed for a part of the code
 
 
 # Web API, REST, FETCH, Async, Request, Response
-There is originally a request for information, that is then fetched. Once fetched it returns the response from the data that it was taken from, and displayed. With a REST, the same actions and responses are always gotten, while a Web API pulls the info only based on what the request wants. Async reloads and pulls data without any actual manual input. 
+There is originally a request for information, that is then fetched. Fetch is accessing and manipulating resources asynchronously across a network. Once fetched it returns the response from the data that it was taken from, and displayed. With a REST, the same actions and responses are always gotten, while a Web API pulls the info only based on what the request wants. Async reloads and pulls data without any actual manual input. 
 <img width="142" alt="Screen Shot 2022-01-18 at 3 23 23 PM" src="https://user-images.githubusercontent.com/89223703/150034779-40879f41-1ded-4ca0-9874-f6fd422c5e0d.png">
 <img width="643" alt="Screen Shot 2022-01-18 at 3 23 19 PM" src="https://user-images.githubusercontent.com/89223703/150034787-7fd81c8b-4e1a-4bcd-96a8-3114b82bc342.png">
 
