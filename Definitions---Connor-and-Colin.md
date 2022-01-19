@@ -7,7 +7,7 @@ A bit is a binary digit that are expressed as 0's and 1's, and is the most basic
 Data abstraction reduces a body of data in order to simplify the representation of all the data. 
 
 # Lossless/Lossy Compression
-A method of data compression that reduces the size of a file by eliminating data in the file.
+A method of data compression that reduces the size of a file by eliminating data in the file. Lossy reduces bits, although data is lost in the way. A common use of lossy compression is the JPEG algorithm. Lossless also reduces bits, stored or transmitted.
 <img width="317" alt="Screen Shot 2022-01-19 at 2 46 21 PM" src="https://user-images.githubusercontent.com/89223703/150230780-c52b28c9-eac2-4b53-80a5-838a7b0b7d60.png">
 <img width="400" alt="Screen Shot 2022-01-19 at 2 46 24 PM" src="https://user-images.githubusercontent.com/89223703/150230770-945fea32-c616-4a6f-8314-2b60ea1c0496.png">
 
