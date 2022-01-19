@@ -7,6 +7,7 @@ A bit is a binary digit that are expressed as 0's and 1's. A group of 8 bits are
 Data abstraction reduces a body of data in order to simplify the representation of all the data. 
 
 # Lossless/Lossy Compression
+A method of data compression that reduces the size of a file by eliminating data in the file.
 
 # Metadata
 Data that provides one or more aspects of another part of data. It summarizes basic information about other data that makes it easier to work with.<img width="592" alt="Screen Shot 2022-01-18 at 3 03 55 PM" src="https://user-images.githubusercontent.com/89223703/150032800-1a898c9f-f1d1-4f60-9ac9-93d3956b60a7.png">
