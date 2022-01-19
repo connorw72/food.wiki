@@ -103,4 +103,4 @@ Delete is responsible for completely removing data from a database.
 ![delete](https://user-images.githubusercontent.com/89219634/150034226-71c17c2f-98a6-4bb2-b473-3881718e3877.PNG)
 
 # Sort, Search-Linear/Binary
-A linear search is a search process that involves checking each element of a list.
+A linear search is a search process that involves checking each element of a list. Sort is reorganizing items in a specific order.
