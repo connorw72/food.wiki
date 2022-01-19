@@ -8,6 +8,8 @@ Data abstraction reduces a body of data in order to simplify the representation 
 
 # Lossless/Lossy Compression
 A method of data compression that reduces the size of a file by eliminating data in the file.
+<img width="317" alt="Screen Shot 2022-01-19 at 2 46 21 PM" src="https://user-images.githubusercontent.com/89223703/150230780-c52b28c9-eac2-4b53-80a5-838a7b0b7d60.png">
+<img width="400" alt="Screen Shot 2022-01-19 at 2 46 24 PM" src="https://user-images.githubusercontent.com/89223703/150230770-945fea32-c616-4a6f-8314-2b60ea1c0496.png">
 
 # Metadata
 Data that provides one or more aspects of another part of data. It summarizes basic information about other data that makes it easier to work with.<img width="592" alt="Screen Shot 2022-01-18 at 3 03 55 PM" src="https://user-images.githubusercontent.com/89223703/150032800-1a898c9f-f1d1-4f60-9ac9-93d3956b60a7.png">
