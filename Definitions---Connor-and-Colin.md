@@ -62,19 +62,24 @@ Object-oriented programming is a model that organizes and creates software aroun
 **Class**
 
 A class is written to define and create objects. It usually is used to create multiple objects of the same type
+![class](https://user-images.githubusercontent.com/89219634/150229300-d3dcbf71-32df-490c-8b8e-c0f51781ede4.PNG)
 
 
 **Attribute**
 
 An attribute is the column name and content of data under it. The attribute often describes the data found in the column below it.
+![Attribute](https://user-images.githubusercontent.com/89219634/150229293-7963d38d-7599-4ace-b1e4-a089fc9ab1e9.PNG)
 
 **Method**
 
 A method is like a function for your OOP. It is reusable code that can be called upon so as to avoid rewriting the same code multiple times.
+![Method](https://user-images.githubusercontent.com/89219634/150229282-8461abec-4126-4823-81b9-7549759c8b70.PNG)
 
 **Object**
 
 An object can be a variable, data structure, function or method. They contain value and are referenced via identifiers.
+![objects](https://user-images.githubusercontent.com/89219634/150229308-d3064f96-52ac-4b23-8c86-5fc6be5cc42f.PNG)
+
 # CRUD
 Crud is made up of four parts; Create, Read, Update and Delete. Most of these definitions are self-explanatory.
 
