@@ -13,10 +13,10 @@ A method of data compression that reduces the size of a file by eliminating data
 Data that provides one or more aspects of another part of data. It summarizes basic information about other data that makes it easier to work with.<img width="592" alt="Screen Shot 2022-01-18 at 3 03 55 PM" src="https://user-images.githubusercontent.com/89223703/150032800-1a898c9f-f1d1-4f60-9ac9-93d3956b60a7.png">
 
 # Computer Network, Parallel/Distributed computing
-A computer network is two or more computers that are connected so that they could share the data.
+A computer network is two or more computers that are connected so that they could share the data. Distributed computing is linking together multiple computer servers over a network to share data and to coordinate processing power. Parallel computing is multiple processors that perform multiple tasks assigned to them simultaneously.
 
 # Protocol, TCP/IP, HTTP, GET, POST
-HTTP is Application-level Internet protocol (stands for Hypertext Transfer Protocol). A POST is used to send data to a server to create/update a resource. GET is a command used to request data from a Web server. Protocol are guidelines for data communication.
+HTTP is Application-level Internet protocol (stands for Hypertext Transfer Protocol). A POST is used to send data to a server to create/update a resource. GET is a command used to request data from a Web server. Protocol are guidelines for data communication. TCP is organizing data in a way that ensures secure transmission between server and client.
 
 # Library, Dependencies, Import
 A dependency is an essential functionality that is needed for a part of the code to work. Different libraries can be a dependency for a specific line of code to work and depend on. Libraries are specific prewritten code that users can utilize. Import is where one module gains access to the code, by the process of importing the code.
