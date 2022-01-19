@@ -54,6 +54,26 @@ The control is used to create new data and databases within your code. It is mai
 
 # OOP, Class, Attribute, Method, Object
 
+**OOP**
+
+Object-oriented programming is a model that organizes and creates software around data and/or objects.
+
+**Class**
+
+A class is written to define and create objects. It usually is used to create multiple objects of the same type
+
+
+**Attribute**
+
+An attribute is the column name and content of data under it. The attribute often describes the data found in the column below it.
+
+**Method**
+
+A method is like a function for your OOP. It is reusable code that can be called upon so as to avoid rewriting the same code multiple times.
+
+**Object**
+
+An object can be a variable, data structure, function or method. They contain value and are referenced via identifiers.
 # CRUD
 Crud is made up of four parts; Create, Read, Update and Delete. Most of these definitions are self-explanatory.
 
