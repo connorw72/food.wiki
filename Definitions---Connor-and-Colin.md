@@ -1,5 +1,5 @@
 # Binary/Hexadecimal, Bit, Nibble, Byte
-A bit is a binary digit that are expressed as 0's and 1's. A group of 8 bits are called a byte. A single byte can store information such as, a single letter, number, or symbol. A group of 4 bits can be replaced as a hexadecimal, and multiple groups of 4 bits can be replaced as a hexadecimal. There are 16 hexadecimal digits. A nibble is 4 bits, or a half-byte. 
+A bit is a binary digit that are expressed as 0's and 1's, and is the most basic unit in computing. A single byte can store information such as, a single letter, number, or symbol. A group of 4 bits can be replaced as a hexadecimal, and multiple groups of 4 bits can be replaced as a hexadecimal. There are 16 hexadecimal digits. A nibble is 4 bits, or a half-byte. 
 <img width="306" alt="Screen Shot 2022-01-18 at 3 17 16 PM" src="https://user-images.githubusercontent.com/89223703/150034105-67184711-a82f-473f-8710-b7f669e5df9d.png">
 <img width="432" alt="Screen Shot 2022-01-18 at 3 17 13 PM" src="https://user-images.githubusercontent.com/89223703/150034112-ae615352-a949-4ee9-9f8e-f336f3c22039.png">
 
@@ -13,8 +13,10 @@ A method of data compression that reduces the size of a file by eliminating data
 Data that provides one or more aspects of another part of data. It summarizes basic information about other data that makes it easier to work with.<img width="592" alt="Screen Shot 2022-01-18 at 3 03 55 PM" src="https://user-images.githubusercontent.com/89223703/150032800-1a898c9f-f1d1-4f60-9ac9-93d3956b60a7.png">
 
 # Computer Network, Parallel/Distributed computing
+A computer network is two or more computers that are connected so that they could share the data.
 
 # Protocol, TCP/IP, HTTP, GET, POST
+HTTP is Application-level Internet protocol (stands for Hypertext Transfer Protocol). A POST is used to send data to a server to create/update a resource. GET is a command used to request data from a Web server. Protocol are guidelines for data communication.
 
 # Library, Dependencies, Import
 A dependency is an essential functionality that is needed for a part of the code to work. Different libraries can be a dependency for a specific line of code to work and depend on. Libraries are specific prewritten code that users can utilize. Import is where one module gains access to the code, by the process of importing the code.
@@ -29,7 +31,7 @@ There is originally a request for information, that is then fetched. Once fetche
 <img width="643" alt="Screen Shot 2022-01-18 at 3 23 19 PM" src="https://user-images.githubusercontent.com/89223703/150034787-7fd81c8b-4e1a-4bcd-96a8-3114b82bc342.png">
 
 # Blueprints
-A way to organize a group of related views and other code. The views and code is registered in a blueprint rather than an application. Routes are then created by the blueprint in order to access the different applications. 
+A way to organize a group of related views and other code. The views and code is registered in a blueprint rather than an application. Routes are then created by the blueprint in order to access the different applications. A blueprint is a plan or outline that guides a piece of software in a process.
 <img width="428" alt="Screen Shot 2022-01-18 at 2 54 25 PM" src="https://user-images.githubusercontent.com/89223703/150031884-82697ee8-7bfc-49b7-83c0-1175ca61d897.png">
 <img width="751" alt="Screen Shot 2022-01-18 at 2 54 34 PM" src="https://user-images.githubusercontent.com/89223703/150031897-25ad236e-3cca-44d5-8fa0-81a3312fcda6.png">
 <img width="351" alt="Screen Shot 2022-01-18 at 2 54 38 PM" src="https://user-images.githubusercontent.com/89223703/150031905-85fb6494-2299-457c-9416-03e5bac51fe7.png">
@@ -99,4 +101,6 @@ Update is responsible for editing and changing data that has already been put in
 
 Delete is responsible for completely removing data from a database.
 ![delete](https://user-images.githubusercontent.com/89219634/150034226-71c17c2f-98a6-4bb2-b473-3881718e3877.PNG)
+
 # Sort, Search-Linear/Binary
+A linear search is a search process that involves checking each element of a list.
