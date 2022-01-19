@@ -109,3 +109,4 @@ Delete is responsible for completely removing data from a database.
 # Sort, Search-Linear/Binary
 A linear search is a search process that involves checking each element of a list. Sort is reorganizing items in a specific order.
 Binary search is the process of splitting a sorted list of data in half until the desired data is found.
+![search](https://user-images.githubusercontent.com/89219634/150231393-707f6ee8-ac16-4bfb-af88-a5914cb25f2b.PNG)
