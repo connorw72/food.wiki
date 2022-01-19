@@ -1,5 +1,5 @@
 # Binary/Hexadecimal, Bit, Nibble, Byte
-A bit is a binary digit that are expressed as 0's and 1's. A group of 8 bits are called a byte. A single byte can store information such as, a single letter, number, or symbol. A group of 4 bits can be replaced as a hexadecimal, and multiple groups of 4 bits can be replaced as a hexadecimal. A nibble is 4 bits, or a half-byte. 
+A bit is a binary digit that are expressed as 0's and 1's. A group of 8 bits are called a byte. A single byte can store information such as, a single letter, number, or symbol. A group of 4 bits can be replaced as a hexadecimal, and multiple groups of 4 bits can be replaced as a hexadecimal. There are 16 hexadecimal digits. A nibble is 4 bits, or a half-byte. 
 <img width="306" alt="Screen Shot 2022-01-18 at 3 17 16 PM" src="https://user-images.githubusercontent.com/89223703/150034105-67184711-a82f-473f-8710-b7f669e5df9d.png">
 <img width="432" alt="Screen Shot 2022-01-18 at 3 17 13 PM" src="https://user-images.githubusercontent.com/89223703/150034112-ae615352-a949-4ee9-9f8e-f336f3c22039.png">
 
