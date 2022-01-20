@@ -22,7 +22,8 @@ Data that provides one or more aspects of another part of data. It summarizes ba
 A computer network is two or more computers that are connected so that they could share the data. Distributed computing is linking together multiple computer servers over a network to share data and to coordinate processing power. Parallel computing is multiple processors that perform multiple tasks assigned to them simultaneously.
 
 # Protocol, TCP/IP, HTTP, GET, POST
-HTTP is Application-level Internet protocol (stands for Hypertext Transfer Protocol). A POST is used to send data to a server to create/update a resource. GET is a command used to request data from a Web server. Protocol are guidelines for data communication. TCP is organizing data in a way that ensures secure transmission between server and client.
+Protocol is the guidelines for data communication.TCP is organizing data in a way that ensures secure transmission between server and client, and IP is the set rules of governing the format of data sent between different routers. HTTP is Application-level Internet protocol (stands for Hypertext Transfer Protocol), which is used to exchange files.   GET is a command used to request data from a Web server. A POST is used to send data to a server to create/update a resource.
+
 
 # Library, Dependencies, Import
 A dependency is an essential functionality that is needed for a part of the code to work. Different libraries can be a dependency for a specific line of code to work and depend on. Libraries are specific prewritten code that users can utilize. Import is where one module gains access to the code, by the process of importing the code.
