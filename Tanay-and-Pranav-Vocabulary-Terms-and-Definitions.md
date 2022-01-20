@@ -40,6 +40,8 @@ This is built through the Python import system and replaces similar functionalit
 Computer network is where multiple computers are connected in order to electronically communicate data. It is done through common communication protocols.
 Parallel/distributed computing is where two or more computers each perform numerous tasks and are able to share data by staying connected over a network.
 
+![Screen Shot 2022-01-20 at 12 22 43 PM](https://user-images.githubusercontent.com/89223545/150416199-b2366e43-78ed-48a4-8d67-7478ab65bfbc.png)
+
 
 # Protocol, TCP/IP, HTTP, GET, POST
 Network protocol is a set of rules that allow devices to transmit and receive data on the same network. It breaks down large/complex processes and allows computers to practically communicate with each other. 
