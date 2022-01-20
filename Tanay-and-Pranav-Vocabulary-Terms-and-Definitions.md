@@ -6,11 +6,15 @@ For each binary digit, there is a decimal place that is 2x.
 Nibble is 4 bits; Hexadecimal is a group of 4 bits.
 Hexadecimal is a base 16 system to simplify the representation of binary sequences.
 
+![Screen Shot 2022-01-19 at 9 59 00 PM](https://user-images.githubusercontent.com/60719508/150282106-67e7f28c-5101-446c-b96a-f6616ff93909.png)
+![Screen Shot 2022-01-19 at 10 01 15 PM](https://user-images.githubusercontent.com/60719508/150282360-8bc4a8bf-cc2f-4fb1-95c9-44557ffd9d59.png)
+
 
 
 # Data, Data Abstraction
 In python, we can achieve abstraction by using classes and interfaces that are abstract. A class consists of one or more abstract methods. They usually don’t contain their implementation.
 An example of abstraction in python is when we hide the real implementation of an application from the user and emphasize only the part in which they are using it.
+
 
 
 # Lossless/Lossy Compression
@@ -40,6 +44,8 @@ Collections of prewritten code and a suite of data that helps users compile, bui
 Dependencies are where objects use a function of another object in order to run and execute a program; one form of this is data dependencies, which use a piece of software that relies on another one.
 Import requests from a library or different programs into the one you are using. This allows you to export or save a file so that you can use that program in your own.
 
+![Screen Shot 2022-01-19 at 10 02 08 PM](https://user-images.githubusercontent.com/60719508/150282477-627cf88d-cbaf-4053-baa6-a8e9db8562e1.png)
+
 
 
 # Web API, REST, FETCH, Async, Request, Response
@@ -54,6 +60,10 @@ Async request will automatically update the data by constantly pulling from the 
 It can have both templates static files, and views that are connected with the routes run.
 It is usually an extension that is used for building rest API’s.
 It also helps to simplify the jobs of applications and provide central operation for flask extensions to be registered within the application
+
+![Screen Shot 2022-01-19 at 10 03 02 PM](https://user-images.githubusercontent.com/60719508/150282576-d7bccb34-402a-4ea2-8a8c-ebe5a4deffcf.png)
+
+![Screen Shot 2022-01-19 at 10 03 57 PM](https://user-images.githubusercontent.com/60719508/150282689-c329e2bc-67f7-4a12-91a7-f2383d07d83a.png)
 
 
 
@@ -110,18 +120,26 @@ Create, Read, Update, Delete. This acronym involves the process of storage appli
 
 Create is where data and information are added to the database.
 
+![Screen Shot 2022-01-19 at 10 13 12 PM](https://user-images.githubusercontent.com/60719508/150283671-5d89e7e1-6ac4-4bdf-b77a-de3d81dd447e.png)
+
 **Read**
 
 Read is where the data is displayed after being retrieved from the database.
+
+![Screen Shot 2022-01-19 at 10 12 56 PM](https://user-images.githubusercontent.com/60719508/150283636-d4f8a019-31d3-49e6-9210-ac7c6de6d8d7.png)
 
 
 **Update**
 
 Update allows for the constant updating of data from the database source.
 
+![Screen Shot 2022-01-19 at 10 12 02 PM](https://user-images.githubusercontent.com/60719508/150283544-a3cb21a6-94e5-4b1a-8b8c-277381ed0049.png)
+
 **Delete**
 
 Delete removes any of the unnecessary data from the database.
+
+![Screen Shot 2022-01-19 at 10 12 32 PM](https://user-images.githubusercontent.com/60719508/150283605-35786060-e9e2-4fd0-9bb4-c341b3a3274e.png)
 
 
 # Sort, Search-Linear/Binary
