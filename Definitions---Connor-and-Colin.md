@@ -24,6 +24,7 @@ A computer network is two or more computers that are connected so that they coul
 
 # Protocol, TCP/IP, HTTP, GET, POST
 Protocol is the guidelines for data communication.TCP is organizing data in a way that ensures secure transmission between server and client, and IP is the set rules of governing the format of data sent between different routers. HTTP is Application-level Internet protocol (stands for Hypertext Transfer Protocol), which is used to exchange files.   GET is a command used to request data from a Web server. A POST is used to send data to a server to create/update a resource.
+<img width="853" alt="Screen Shot 2022-01-19 at 10 13 44 PM" src="https://user-images.githubusercontent.com/89223703/150283730-496b30fe-da7e-4527-b313-d845448195eb.png">
 
 
 # Library, Dependencies, Import
