@@ -15,17 +15,25 @@ Hexadecimal is a base 16 system to simplify the representation of binary sequenc
 In python, we can achieve abstraction by using classes and interfaces that are abstract. A class consists of one or more abstract methods. They usually don’t contain their implementation.
 An example of abstraction in python is when we hide the real implementation of an application from the user and emphasize only the part in which they are using it.
 
+<img width="699" alt="Screen Shot 2022-01-19 at 10 32 40 PM" src="https://user-images.githubusercontent.com/60719508/150285840-23d6e31f-8966-4626-93ce-f95d339316ba.png">
+
+<img width="358" alt="Screen Shot 2022-01-19 at 10 33 15 PM" src="https://user-images.githubusercontent.com/60719508/150285916-d5ad012a-be20-450a-975a-5b4d664042ea.png">
+
 
 
 # Lossless/Lossy Compression
 This is when the compression restores the large files to its original form with loss of some data which can be considered as not as noticeable, whereas the lossy compression makes sure that the original is restored without any loss of data.
 JPEG is an example of lossy compression as the file loses some data but most of it is restored to the original.
 
+![Screen Shot 2022-01-19 at 10 32 13 PM](https://user-images.githubusercontent.com/60719508/150285777-f4dd56fc-9d1a-4e50-8213-0570ecb947a7.png)
+
 
 
 # Metadata
 This is a library that provides access to different installed packages within metadata.
 This is built through the Python import system and replaces similar functionality in the entry point API and through the metadata API.
+
+![Screen Shot 2022-01-19 at 10 31 42 PM](https://user-images.githubusercontent.com/60719508/150285713-b7c6e13c-fcca-4746-a6d3-61dd3bf21455.png)
 
 
 # Computer Network, Parallel/Distributed computing
@@ -50,8 +58,17 @@ Import requests from a library or different programs into the one you are using.
 
 # Web API, REST, FETCH, Async, Request, Response
 Web API’s pull data from databases and sources in order to provide an interface for users on the server.
+
+![Screen Shot 2022-01-19 at 10 30 22 PM](https://user-images.githubusercontent.com/60719508/150285572-294cec05-c686-4997-b0c1-5f496c507202.png)
+
 REST API is where the server is constantly pulling the same resources and data from the databases.
+
+
+
 Fetch is an asynchronous request that “fetches” the data from the database.
+
+![Screen Shot 2022-01-19 at 10 29 37 PM](https://user-images.githubusercontent.com/60719508/150285494-a80137f6-974c-490c-84be-07ae32bb2df2.png)
+
 Async request will automatically update the data by constantly pulling from the database.
 
 
@@ -79,6 +96,12 @@ Model code helps update new data and information from the database.
 **View**
 
 View is basically the front-end of code that displays the updated data.
+
+
+![Screen Shot 2022-01-19 at 10 26 19 PM](https://user-images.githubusercontent.com/60719508/150285108-f437760f-71f3-41f0-b999-86cb23babe23.png)
+
+![Screen Shot 2022-01-19 at 10 26 51 PM](https://user-images.githubusercontent.com/60719508/150285162-5dd3ea1a-a31d-4083-964d-4cac9092af0d.png)
+
 
 
 **Control**
@@ -111,6 +134,10 @@ OOP (Object-oriented Programming) is a model where software is implemented aroun
 **Class, Attribute, Method, Object**
 
 Class is a blueprint or definition of the object, while the attributes are the variables/parameters of the class with the methods being the basic procedures and functions of the program
+
+![Screen Shot 2022-01-19 at 10 27 34 PM](https://user-images.githubusercontent.com/60719508/150285261-a6df3266-373f-4643-8f5e-9f3759a8750b.png)
+
+![Screen Shot 2022-01-19 at 10 28 07 PM](https://user-images.githubusercontent.com/60719508/150285323-eaefb290-9aa7-474f-ba13-fb3d817b326f.png)
 
 
 # CRUD
@@ -145,4 +172,6 @@ Delete removes any of the unnecessary data from the database.
 # Sort, Search-Linear/Binary
 Sort is where items are reorganized in a specific order, which can help with a linear search that involves checking all the elements of a list.
 Similarly, binary search is where the list of data is divided in half until the data needed is achieved.
+
+![Screen Shot 2022-01-19 at 10 35 05 PM](https://user-images.githubusercontent.com/60719508/150286120-cc97b191-76b7-4afa-83ed-461898d7432a.png)
 
