@@ -20,6 +20,7 @@ Data that provides one or more aspects of another part of data. It summarizes ba
 
 # Computer Network, Parallel/Distributed computing
 A computer network is two or more computers that are connected so that they could share the data. Distributed computing is linking together multiple computer servers over a network to share data and to coordinate processing power. Parallel computing is multiple processors that perform multiple tasks assigned to them simultaneously.
+<img width="358" alt="Screen Shot 2022-01-19 at 2 57 45 PM" src="https://user-images.githubusercontent.com/89223703/150282423-49f2e5c8-2d02-484c-9009-ff3151c0dab3.png"> - Multiple tasks assigned to different members to work on simultaneously.
 
 # Protocol, TCP/IP, HTTP, GET, POST
 Protocol is the guidelines for data communication.TCP is organizing data in a way that ensures secure transmission between server and client, and IP is the set rules of governing the format of data sent between different routers. HTTP is Application-level Internet protocol (stands for Hypertext Transfer Protocol), which is used to exchange files.   GET is a command used to request data from a Web server. A POST is used to send data to a server to create/update a resource.
