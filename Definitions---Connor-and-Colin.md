@@ -71,6 +71,7 @@ A code sequence is a set of functions or actions that are completed in a specifi
 **Procedures/Functions**
 
 Procedures and functions can be used to call upon a block of code. A procedure performs a task while a function returns values.
+![procedure-function](https://user-images.githubusercontent.com/89219634/150286241-ffd5d99e-3a39-4422-a6f1-1ea7fa818665.PNG)
 
 **Procedural Abstraction**
 
