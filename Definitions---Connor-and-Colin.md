@@ -67,6 +67,7 @@ The control is used to create new data and databases within your code. It is mai
 **Code Sequence**
 
 A code sequence is a set of functions or actions that are completed in a specified order until all parts have been carried out.
+![codeSequence](https://user-images.githubusercontent.com/89219634/150286847-2fec7529-3680-4184-a7ae-066109841057.PNG)
 
 **Procedures/Functions**
 
