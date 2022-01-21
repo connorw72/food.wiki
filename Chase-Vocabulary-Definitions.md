@@ -1,5 +1,5 @@
 # Binary/Hexadecimal, Bit, Nibble, Byte
-<br>Bit: A bit is a one or zero. one being on. Zero being off
+Bit: A bit is a one or zero. one being on. Zero being off
 <br>Nibble: A nibble is 4 bits or half a byte
 <br>Byte: A byte is 8 bits 
 <br>Binary: Binary is the system of 1’s and 0’s that are used to store information base 2
