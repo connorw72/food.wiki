@@ -16,11 +16,11 @@ Data: Data is the information stored and processed in the computer
 # Lossless/Lossy Compression
 Lossless Compression: Lossless Compression is when you compress something and it doesn’t lose any quality 
 <br>Lossy Compression: Lossy Compression is when you compress something and get rid of the least important parts of it.
-
+![LossyCompression](https://user-images.githubusercontent.com/89167167/150449805-bf75f643-31e9-4916-938a-6875ccd69804.png)
 
 # Metadata
 Metadata: Metadata is data that is used to describe other data
-
+![Meta](https://user-images.githubusercontent.com/89167167/150449935-cba3e177-2ba7-4aba-abdf-17d295b7bb50.png)
 
 # Computer Network, Parallel/Distributed computing
 Computer Network: A computer network is 2 or more computers that are connected and communicating with each other
@@ -40,7 +40,7 @@ TCP: TCP defines how to transfer data by disassembling it on one end and then re
 Library: A library is a bunch of functions that are used by a computer
 <br>Dependencies: Dependencies are where an object uses a function of another object
 <br>Import: Import allows you to use data produced by another application on yours
-
+![Librarys](https://user-images.githubusercontent.com/89167167/150450025-5171b2ee-96a5-449b-b8c4-d7d029b113a6.png)
 
 # Web API, REST, FETCH, Async, Request, Response
 Web API: An API is an Application Programming Interface, it is a bunch of protocols for integrating applications in a web browser
@@ -49,11 +49,12 @@ Web API: An API is an Application Programming Interface, it is a bunch of protoc
 <br>Async: Different processes that operate independently from other functions 
 <br>Request: a message between objects
 <br>Response: The response to a request by the object
-
+![Api](https://user-images.githubusercontent.com/89167167/150450093-7ea1999a-7957-4db0-a29a-a39b378d7d82.png)
 
 # Blueprints
 Blueprints: This allows you to organize your files well
-
+![Blueprints](https://user-images.githubusercontent.com/89167167/150450187-95ee871f-79f8-4c4b-822f-b03f34d4904d.png)
+![Blueprints2](https://user-images.githubusercontent.com/89167167/150450192-a4f39973-e346-453e-b1cb-39cde75e41d3.png)
 
 # MVC
 MVC: It stands for Model View Controller it is used to implement user interfaces that separate code and the display
@@ -68,15 +69,20 @@ Code sequence: A logical structure of a program that helps the code run in the r
 # OOP, Class, Attribute, Method, Object
 OOP: Stands for Object-Oriented Programming a model that has software design by around data and objects as opposed to functions and logic
 <br>Class: A class is also known as a blueprint and a definition of an object 
+![Class](https://user-images.githubusercontent.com/89167167/150450489-c084b5aa-49fb-47b4-b241-172326cfff14.png)
 
 
 <br># CRUD
 Crud: CRUD is used for databases, four functions are good. (Create, read, update, delete)
-
+![Create](https://user-images.githubusercontent.com/89167167/150450852-9a181d37-5f13-412d-8953-b2414f2575e4.png)
+![Read](https://user-images.githubusercontent.com/89167167/150450859-eef55f64-dfa3-43ae-ae3c-c47955dc1dfa.png)
+![Update](https://user-images.githubusercontent.com/89167167/150450863-735c3085-7964-46e3-b7e2-662e8b6cb831.png)
+![Delete](https://user-images.githubusercontent.com/89167167/150450868-d2bfd212-61e4-46c7-ba21-db35e0998002.png)
 
 <br># Sort, Search-Linear/Binary
 Sort: An arranged sequence 
 <br>Search Linear: Going step by step in a program to find an element with the right order. 
 <br>Binary Search: Put numbers in order and use a recursive pattern to find the element
+![Search](https://user-images.githubusercontent.com/89167167/150450930-80f0ed86-b78c-4034-9a9b-f6eac7818ed9.png)
 
 
