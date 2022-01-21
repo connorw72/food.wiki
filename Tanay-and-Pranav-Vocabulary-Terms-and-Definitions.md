@@ -30,8 +30,7 @@ JPEG is an example of lossy compression as the file loses some data but most of 
 
 
 # Metadata
-This is a library that provides access to different installed packages within metadata.
-This is built through the Python import system and replaces similar functionality in the entry point API and through the metadata API.
+Displays the basic information about the data on the application page via HTML and front-end code.
 
 ![Screen Shot 2022-01-19 at 10 31 42 PM](https://user-images.githubusercontent.com/60719508/150285713-b7c6e13c-fcca-4746-a6d3-61dd3bf21455.png)
 
