@@ -1,19 +1,17 @@
 # Binary/Hexadecimal, Bit, Nibble, Byte
 Bit: A bit is a one or zero. one being on. Zero being off
-![bit](https://user-images.githubusercontent.com/89167167/150449435-5ef342db-9c32-4c7c-a8ed-713c9817248f.png)
 <br>Nibble: A nibble is 4 bits or half a byte
 <br>Byte: A byte is 8 bits 
 <br>Binary: Binary is the system of 1’s and 0’s that are used to store information base 2
-![Binary](https://user-images.githubusercontent.com/89167167/150449571-28e00f8e-8e31-474c-9899-292ce63874eb.png)
 <br>Hexadecimal: Hexadecimal is a base 16 system where 4 bits make up one unit
-
+![bit](https://user-images.githubusercontent.com/89167167/150449435-5ef342db-9c32-4c7c-a8ed-713c9817248f.png)
+![Binary](https://user-images.githubusercontent.com/89167167/150449571-28e00f8e-8e31-474c-9899-292ce63874eb.png)
 
 # Data, Data Abstraction
 Data: Data is the information stored and processed in the computer 
+<br>Data abstraction: Data abstraction is where you hide the unnecessary bits of information about data and only show the important information.
 <img width="682" alt="Data" src="https://user-images.githubusercontent.com/89167167/150449634-68c6509f-72bd-4a9b-b136-1689344c020c.png">
 <img width="358" alt="Data2" src="https://user-images.githubusercontent.com/89167167/150449643-ddca7fb5-f922-42fe-b76f-cf472130c194.png">
-<br>Data abstraction: Data abstraction is where you hide the unnecessary bits of information about data and only show the important information.
-
 
 # Lossless/Lossy Compression
 Lossless Compression: Lossless Compression is when you compress something and it doesn’t lose any quality 
