@@ -8,5 +8,7 @@ Must Include:
 1. Moving Robot
 2. Anagrams game
 3. Tic Tac Toe
-4. 
-5.
+4. Jeopardy Game
+Final Idea: 
+# How it meets requirements:
+
