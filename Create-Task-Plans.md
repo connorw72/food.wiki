@@ -28,7 +28,7 @@ Side Scrolling Animal Game
     * ie; hitting enemies, collecting coins/items,
 * Use of iteration in re-starting game
 * Input/Output in movement inputs
-* Selection and Sequencing used throuhghout in game events
+* Selection and Sequencing used throughout in game events
 # Chase
 1. An API that has a list of animals that can be adopted
 2. Simple hangman game 
