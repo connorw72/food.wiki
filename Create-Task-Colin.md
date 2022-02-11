@@ -8,3 +8,5 @@ Side Scrolling Animal Game
 * Selection and Sequencing used throughout in game events
 
 Current Progress
+![gameProgress1](https://user-images.githubusercontent.com/89219634/153654430-e0ceb4cf-46de-47ee-b996-c8447656b4a3.PNG)
+
