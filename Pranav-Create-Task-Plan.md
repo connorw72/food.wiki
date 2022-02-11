@@ -1,0 +1,1 @@
+I am going to make wordle. I will use procedural abstraction in order to take in the letter from the user. I will create a list in order to store the different words that will be displayed in the wordle game. I will use iteration in order to loop through to make sure that the letter is actually part of the code. 
