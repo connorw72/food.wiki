@@ -21,11 +21,11 @@ These are our create task plans. Going member by member, these are our steps and
 3. Create ideas and connections for what to do with Pet Adoption Idea
 4. Spread awareness/let people know about our project idea
 # Colin 
-1. Side Scrolling Animal Game
-* uses pygame
-* Download and use free assets from sites
-* call functions for various events in game
- - ie; hitting enemies, collecting coins/items,
+Side Scrolling Animal Game
+  * uses pygame
+  * Download and use free assets from sites
+  * call functions for various events in game
+    * ie; hitting enemies, collecting coins/items,
 * Use of iteration in re-starting game
 * Input/Output in movement inputs
 * Selection and Sequencing used throuhghout in game events
