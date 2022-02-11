@@ -9,7 +9,7 @@ Must Include:
 2. Anagrams game
 3. Tic Tac Toe
 4. Jeopardy Game
-Final Idea: Jeopardy Game
+# Final Idea: Jeopardy Game
 We will create a jeopardy game consisting of a score and a bunch of true or false questions. Certain true or false questions will be worth more points than others. There will be a button that causes the question to appear, which the user then answers - if the user is correct their score will be added, and if they are wrong it is subtracted.
 # How it meets requirements:
 There is a list because of the values for each question - there is a different variable for each question value, creating a list of variables/values.
