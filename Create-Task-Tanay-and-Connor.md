@@ -3,7 +3,8 @@ Must Include:
 2. One procedure 
 3. Algorithm that includes sequencing, selection, and iteration
 4. Calls to student developed procedure
-5. Instructions for output
+5. User Input
+6. Instructions for output
 # Ideas
 1. Moving Robot
 2. Anagrams game
