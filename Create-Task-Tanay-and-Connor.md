@@ -11,6 +11,7 @@ Must Include:
 4. Jeopardy Game
 # Final Idea: Jeopardy Game
 We will create a jeopardy game consisting of a score and a bunch of true or false questions. Certain true or false questions will be worth more points than others. There will be a button that causes the question to appear, which the user then answers - if the user is correct their score will be added, and if they are wrong it is subtracted.
+<img width="577" alt="Screen Shot 2022-02-10 at 10 04 18 PM" src="https://user-images.githubusercontent.com/89223703/153544656-261265be-25c5-428e-879a-658acbfca4cc.png">
 # How it meets requirements:
 There is a list because of the values for each question - there is a different variable for each question value, creating a list of variables/values.
 There is one procedure when clicking on the jeopardy button. When clicking on the button, it goes through a procedure telling it to make the button disappear and make the question appear.
