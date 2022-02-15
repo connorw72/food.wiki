@@ -1,11 +1,11 @@
 # Ideas
 
-Side Scroller animal game
-Animal quiz
-Animal based puzzle game
-Calculator with animal facts based on number found
+* Side Scroller animal game
+* Animal quiz
+* Animal based puzzle game
+* Calculator with animal facts based on number found
 
-**Changed Idea**
+# Final Idea
 
 My original idea (side scroller animal game) is out of my skill level, and also, I don't think it will fill all requirements. Instead, I will make a guesser quiz. The quiz will display an animal's nose, and you must guess what animal's nose it is.
 
