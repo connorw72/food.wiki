@@ -1,13 +1,23 @@
-Side Scrolling Animal Game
-  * uses pygame
-  * Download and use free assets from sites
-  * call functions for various events in game
-    * ie; hitting enemies, collecting coins/items,
-* Use of iteration in re-starting game
-* Input/Output in movement inputs
-* Selection and Sequencing used throughout in game events
+# Ideas
 
-Current Progress
-![gameProgress1](https://user-images.githubusercontent.com/89219634/153654430-e0ceb4cf-46de-47ee-b996-c8447656b4a3.PNG)
-Ground scrolls continuously, character sprite implemented, jump function in progress.
+Side Scroller animal game
+Animal quiz
+Animal based puzzle game
+Calculator with animal facts based on number found
+
+**Changed Idea**
+
+My original idea (side scroller animal game) is out of my skill level, and also, I don't think it will fill all requirements. Instead, I will make a guesser quiz. The quiz will display an animal's nose, and you must guess what animal's nose it is.
+
+| Requirement | Application in Code |
+| --- | --- |
+| One list (or other collection type) | List of animal nose images (and possible answers?) |
+| One procedure | Function to generate new questions after answering |
+| Algorithm that includes sequencing, selection, and iteration | Function to determine if answer is correct |
+| Calls to student developed procedure | Separate javascript file containing algorithm and procedure, called in html file |
+| User Input | Answers given for each question |
+| Instructions for output | Shows if submitted answer is correct or wrong |
+
+# Progress
+*started 2/14, currently no tangibles*
 
