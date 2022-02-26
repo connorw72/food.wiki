@@ -13,10 +13,19 @@ Must Include:
 # Final Idea: Jeopardy Game
 We will create a jeopardy game consisting of a score and a bunch of true or false questions. Certain true or false questions will be worth more points than others. There will be a button that causes the question to appear, which the user then answers - if the user is correct their score will be added, and if they are wrong it is subtracted.
 <img width="577" alt="Screen Shot 2022-02-10 at 10 04 18 PM" src="https://user-images.githubusercontent.com/89223703/153544656-261265be-25c5-428e-879a-658acbfca4cc.png">
-# How it meets requirements: WRITE BULLET POINTS ON HOW PROGRAM MEETS REQUIREMENTS
-There is a list because of the values for each question - there is a different variable for each question value, creating a list of variables/values.
-There is one procedure when clicking on the jeopardy button. When clicking on the button, it goes through a procedure telling it to make the button disappear and make the question appear.
-There is sequencing in the procedure as you go through the if then statements. The button must be pressed, the conditions must be met, then the button will disappear and the text will appear. There is selection as this text only appears if given a specific style tag. Iteration will also be used as it goes through each question, in order to not have to write the code out all the time. Iteration will make it simpler, as the questions can be displayed at each position without repeating itself each time.
-There will be the working jeopardy game to show the instructions for output, as well as use of this procedure.
+# How it meets requirements: 
+1. List - there is a list of variables which represent the questions.
+
+2. There is a procedure to determine the score and if the question was answered correctly. It checks the value of the input, then goes through the procedure to see if it adds to the score or subtracts from it. 
+
+3. The algorithm includes sequencing because you go through if then statements to see if the answer is correct. There is selection as the score is only added to if a certain answer is inputted. In addition, there is iteration through the array of questions in order to display the questions.
+
+4. The student developed procedure is called to upon pressing the submit answer button.
+
+5. There is input as the user types in the answer that they believe to be true.
+
+6. The output comes in the form of the score, as based on the user input this output will be produced.
+
+
 
 
