@@ -28,10 +28,4 @@ Need to re-implement index to keep navbar on top, improved general looks
 ![image](https://user-images.githubusercontent.com/89219634/155863916-9f9bf227-f77c-48e5-9c45-f3aa45945de1.png)
 code is working, need to develop list of questions and answers to create actual quiz now; still need to add navbar
 
-# CollegeBoard Write-Ups 1-3
-
-**Write Up 1**
-
-**Write Up 2**
-
-**Write Up 3**
+[# CollegeBoard Write-Ups 1-3](https://docs.google.com/document/d/1GSxZ40Y6YjyhAHV5BIMxW1bKBzm1pJyZ4RdahyDoaGs/edit?usp=sharing)
