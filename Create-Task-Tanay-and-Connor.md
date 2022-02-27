@@ -52,6 +52,7 @@ We will create a jeopardy game consisting of a score and a bunch of true or fals
 
 # Videos
 1. [Connors Video](https://www.loom.com/share/68b3ac7cf283495e9eb2b6b3c92c1e07)
+2. [Tanay's Video](https://www.loom.com/share/c23b565cf2e0436cbb1218f117a53a68)
 
 
 
