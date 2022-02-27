@@ -18,7 +18,8 @@ We will create a jeopardy game consisting of a score and a bunch of true or fals
 
 # How it meets requirements: 
 1. List - there is a list of variables which represent the questions.
-<img width="451" alt="Screen Shot 2022-02-26 at 3 50 14 PM" src="https://user-images.githubusercontent.com/60719508/155862616-da8777e1-d12d-4ef4-bba5-989537879068.png"> 
+<img width="532" alt="image" src="https://user-images.githubusercontent.com/89223703/155895927-4f32803f-91c7-4aea-a0a3-19eed7b684a5.png">
+
 
 
 2. There is a procedure to determine the score and if the question was answered correctly. It checks the value of the input, then goes through the procedure to see if it adds to the score or subtracts from it. 
