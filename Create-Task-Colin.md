@@ -21,3 +21,10 @@ My original idea (side scroller animal game) is out of my skill level, and also,
 # Progress
 *started 2/14, currently no tangibles*
 
+# CollegeBoard Write-Ups 1-3
+
+**Write Up 1**
+
+**Write Up 2**
+
+**Write Up 3**
