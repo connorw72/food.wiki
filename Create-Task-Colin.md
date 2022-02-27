@@ -19,7 +19,14 @@ My original idea (side scroller animal game) is out of my skill level, and also,
 | Instructions for output | Shows if submitted answer is correct or wrong |
 
 # Progress
-*started 2/14, currently no tangibles*
+![image](https://user-images.githubusercontent.com/89219634/155863886-30c13df2-fd0b-4591-8cdf-077199d4e15d.png)
+Formatting is messed up, style is odd
+
+![image](https://user-images.githubusercontent.com/89219634/155863902-e3ce0564-2142-4ee9-92f7-b2f87a4c7117.png)
+Need to re-implement index to keep navbar on top, improved general looks
+
+![image](https://user-images.githubusercontent.com/89219634/155863916-9f9bf227-f77c-48e5-9c45-f3aa45945de1.png)
+code is working, need to develop list of questions and answers to create actual quiz now; still need to add navbar
 
 # CollegeBoard Write-Ups 1-3
 
