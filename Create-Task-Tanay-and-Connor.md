@@ -50,5 +50,8 @@ We will create a jeopardy game consisting of a score and a bunch of true or fals
 <img width="85" alt="Screen Shot 2022-02-26 at 3 55 26 PM" src="https://user-images.githubusercontent.com/60719508/155862740-b8ac3c2a-ad73-49a0-9dc7-5f560fd83504.png">
 <img width="102" alt="Screen Shot 2022-02-26 at 3 55 36 PM" src="https://user-images.githubusercontent.com/60719508/155862741-b5db6f34-2050-4097-bd1b-adf45d770638.png">
 
+# Videos
+1. [Connors Video](https://www.loom.com/share/68b3ac7cf283495e9eb2b6b3c92c1e07)
+
 
 
