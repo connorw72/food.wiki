@@ -12,7 +12,10 @@ Must Include:
 4. Jeopardy Game
 # Final Idea: Jeopardy Game
 We will create a jeopardy game consisting of a score and a bunch of true or false questions. Certain true or false questions will be worth more points than others. There will be a button that causes the question to appear, which the user then answers - if the user is correct their score will be added, and if they are wrong it is subtracted.
-<img width="577" alt="Screen Shot 2022-02-10 at 10 04 18 PM" src="https://user-images.githubusercontent.com/89223703/153544656-261265be-25c5-428e-879a-658acbfca4cc.png">
+![Screen Shot 2022-02-26 at 3 59 40 PM](https://user-images.githubusercontent.com/60719508/155862834-fd4456d6-8ce2-4b92-b2be-b2a2d691d59b.png)
+
+![Screen Shot 2022-02-26 at 4 00 34 PM](https://user-images.githubusercontent.com/60719508/155862860-00bc9577-c195-438d-95cf-74839468ee79.png)
+
 # How it meets requirements: 
 1. List - there is a list of variables which represent the questions.
 <img width="451" alt="Screen Shot 2022-02-26 at 3 50 14 PM" src="https://user-images.githubusercontent.com/60719508/155862616-da8777e1-d12d-4ef4-bba5-989537879068.png"> 
