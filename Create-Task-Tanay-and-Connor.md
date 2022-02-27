@@ -29,21 +29,24 @@ We will create a jeopardy game consisting of a score and a bunch of true or fals
 
 
 3. The algorithm includes sequencing because you go through if then statements to see if the answer is correct. There is selection as the score is only added to if a certain answer is inputted. In addition, there is iteration through the array of questions in order to display the questions.
-<img width="519" alt="Screen Shot 2022-02-26 at 3 54 05 PM" src="https://user-images.githubusercontent.com/60719508/155862702-42fe90bb-f680-4de0-bdb6-3dc028f8b0e3.png">
+<img width="529" alt="image" src="https://user-images.githubusercontent.com/89223703/155896007-d4304e0e-3dc2-47f4-baf7-7906b09c5850.png">
+<img width="528" alt="image" src="https://user-images.githubusercontent.com/89223703/155896011-44391502-727d-47a0-bf78-78a7c54ba398.png">
+<img width="479" alt="image" src="https://user-images.githubusercontent.com/89223703/155896018-11791fde-5c98-4fc6-98c2-41f037bdc1bd.png">
 
 
 
 
 4. The student developed procedure is called to upon pressing the submit answer button.
-<img width="362" alt="Screen Shot 2022-02-26 at 3 55 04 PM" src="https://user-images.githubusercontent.com/60719508/155862730-6de943f1-2158-4b1f-ae13-abd601b87a9b.png">
+<img width="247" alt="image" src="https://user-images.githubusercontent.com/89223703/155896047-e6399ee3-f5cd-4851-8a43-446a0a5b6511.png">
 
 
 5. There is input as the user types in the answer that they believe to be true.
-<img width="698" alt="Screen Shot 2022-02-26 at 3 54 37 PM" src="https://user-images.githubusercontent.com/60719508/155862718-3d831906-4236-4244-a8cb-3e8922700a9f.png">
+<img width="513" alt="image" src="https://user-images.githubusercontent.com/89223703/155896053-596a8e01-0c29-492f-964d-2413c5c38090.png">
 
 
 
 6. The output comes in the form of the score, as based on the user input this output will be produced.
+<img width="236" alt="image" src="https://user-images.githubusercontent.com/89223703/155896067-231c8b74-304f-47dc-a782-56bc250eeb95.png">
 <img width="85" alt="Screen Shot 2022-02-26 at 3 55 26 PM" src="https://user-images.githubusercontent.com/60719508/155862740-b8ac3c2a-ad73-49a0-9dc7-5f560fd83504.png">
 <img width="102" alt="Screen Shot 2022-02-26 at 3 55 36 PM" src="https://user-images.githubusercontent.com/60719508/155862741-b5db6f34-2050-4097-bd1b-adf45d770638.png">
 
