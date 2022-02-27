@@ -26,6 +26,8 @@ We will create a jeopardy game consisting of a score and a bunch of true or fals
 <img width="481" alt="Screen Shot 2022-02-26 at 3 51 13 PM" src="https://user-images.githubusercontent.com/60719508/155862638-8ed4da70-e442-4073-a508-058655bd761d.png">
 
 
+
+
 3. The algorithm includes sequencing because you go through if then statements to see if the answer is correct. There is selection as the score is only added to if a certain answer is inputted. In addition, there is iteration through the array of questions in order to display the questions.
 <img width="519" alt="Screen Shot 2022-02-26 at 3 54 05 PM" src="https://user-images.githubusercontent.com/60719508/155862702-42fe90bb-f680-4de0-bdb6-3dc028f8b0e3.png">
 
