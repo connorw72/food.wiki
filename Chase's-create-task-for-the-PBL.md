@@ -19,6 +19,7 @@ A rock paper scissors game created with javascript, lists, and algorithms. Inclu
 ![image](https://user-images.githubusercontent.com/89167167/153679300-fbfad789-71db-4627-b496-959f4b9fbe25.png)
 ![image](https://user-images.githubusercontent.com/89167167/153681021-c9dffbe4-b5e0-46d2-84c2-b50fa7fb6afd.png)
 The list is the list of options that a player can choose from. Which we list out 
+<br>
 We have many functions that drive the program such as:
 ![image](https://user-images.githubusercontent.com/89167167/156068316-d2c5937c-30b8-4a53-8a10-7ffdd9c2b8f3.png)
 
