@@ -56,6 +56,7 @@ We will create a jeopardy game consisting of a score and a bunch of true or fals
 
 # Write Ups
 1. [Connor's Write Up](https://docs.google.com/document/d/1_4FAIjCH01kzIAXjQyXlkBfgSHvpRJKDI5BFzzOltrY/edit?usp=sharing)
+2. [Tanay's Write Up](https://docs.google.com/document/d/1FYIpL17op3UzAXX1SmSIMAMgkib8PvjqYeU8Rd9GEyI/edit?usp=sharing)
 
 
 
