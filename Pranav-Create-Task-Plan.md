@@ -8,3 +8,6 @@ I will use procedural abstraction in order to take in the letter from the user, 
 
 # Create Task Video
 https://www.loom.com/share/c78f25be217f4a1e8f967188ac3b7754(Pranav Create Task Video)
+
+# Collegeboard Write Up
+https://docs.google.com/document/d/1-132z_Btv8YmXpWyHBGziFV55Zp1NpdKvCk-8cxz6gM/edit?usp=sharing
