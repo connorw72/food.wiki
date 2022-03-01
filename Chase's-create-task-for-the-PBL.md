@@ -22,5 +22,5 @@ The list is the list of options that a player can choose from. Which will be put
 <br>We have many functions that drive the program such as:
 ![image](https://user-images.githubusercontent.com/89167167/156068316-d2c5937c-30b8-4a53-8a10-7ffdd9c2b8f3.png)
 
-https://www.loom.com/share/dae4167ecf8e4302bb7c5c7d5665163d
+Video: https://www.loom.com/share/dae4167ecf8e4302bb7c5c7d5665163d
 
